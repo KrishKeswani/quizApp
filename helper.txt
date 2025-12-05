@@ -1,0 +1,30 @@
+@ js for modal :-
+
+<script>
+    const signUpLink = document.getElementById("sign_up");
+
+    signUpLink.addEventListener("click", function (event) {
+        event.preventDefault(); // stop the link
+        const modal = new bootstrap.Modal(document.getElementById('staticBackdrop'));
+        modal.show();
+    });
+</script>
+
+
+@ html :-
+
+<input type="hidden" name="" id="">
+
+
+
+
+sql:-
+
+quizes 
+
+create table quizes(
+    quiz_id int primary key,
+    question varchar(500),
+    ans varchar(100),
+    option varchar(400)
+);
